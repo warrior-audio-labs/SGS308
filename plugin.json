@@ -1,0 +1,26 @@
+{
+  "slug": "SGS308",
+  "name": "SGS 308",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS308",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS308",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS308",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS308",
+      "name": "SGS 308",
+      "description": "Triple Envelope Tracker and Preamplifier \u2014 three preamplifiers with envelope followers and pulse outputs, in the Buchla 230e manner, accessible for RackAccess.",
+      "tags": [
+        "Envelope follower",
+        "Utility"
+      ]
+    }
+  ]
+}

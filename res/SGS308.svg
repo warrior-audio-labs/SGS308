@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f1f1f"/>
+<rect x="5" y="5" width="410" height="370" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="210" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">SGS 308</text>
+<text x="210" y="29" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Triple Envelope Tracker</text>
+<text x="28" y="44" fill="#ffffff" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Channel 1</text>
+<text x="28" y="128" fill="#ffffff" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Channel 2</text>
+<text x="28" y="212" fill="#ffffff" font-family="Arial, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Channel 3</text>
+
+<text x="120" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Gain</text>
+<text x="195" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Preamp</text>
+<text x="270" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Follower</text>
+<text x="345" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sensitivity</text>
+<text x="45" y="76" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Decay</text>
+<text x="120" y="76" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Response</text>
+<text x="195" y="76" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 1</text>
+<text x="270" y="76" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 2</text>
+<text x="345" y="76" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pulse</text>
+
+<text x="120" y="120" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Gain</text>
+<text x="195" y="120" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Preamp</text>
+<text x="270" y="120" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Follower</text>
+<text x="345" y="120" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sensitivity</text>
+<text x="45" y="160" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Decay</text>
+<text x="120" y="160" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Response</text>
+<text x="195" y="160" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 1</text>
+<text x="270" y="160" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 2</text>
+<text x="345" y="160" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pulse</text>
+
+<text x="120" y="204" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Gain</text>
+<text x="195" y="204" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Preamp</text>
+<text x="270" y="204" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Follower</text>
+<text x="345" y="204" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sensitivity</text>
+<text x="45" y="244" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Decay</text>
+<text x="120" y="244" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Response</text>
+<text x="195" y="244" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 1</text>
+<text x="270" y="244" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Env 2</text>
+<text x="345" y="244" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Pulse</text>
+<text x="45" y="292" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Mixed</text>
+<text x="120" y="292" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Expand</text>
+<text x="210" y="336" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Status</text>
+</svg>
